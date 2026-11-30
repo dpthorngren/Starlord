@@ -5,7 +5,7 @@ Starlord
 [![Test Coverage](https://dpthorngren.github.io/Starlord/htmlcov/coverage_badge.svg?dummy=unused)](https://dpthorngren.github.io/Starlord/htmlcov/index.html)
 [![Cython Annotation](https://dpthorngren.github.io/Starlord/htmlcov/cython.svg?dummy=unused)](https://dpthorngren.github.io/Starlord/htmlcov/cy_tools.html)
 
-[**Documentation**](https://dpthorngren.github.io/Starlord/), [**Zenodo Record**](https://zenodo.org/records/21911646)
+[**Documentation**](https://dpthorngren.github.io/Starlord/), [**Zenodo Record**](https://zenodo.org/records/24692788)
 
 A Python library for Bayesian fits of models with gridded functions to data, with an emphasis on very flexible stellar model fitting.
 
