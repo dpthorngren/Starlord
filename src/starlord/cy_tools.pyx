@@ -221,7 +221,6 @@ cpdef double trunc_normal_lpdf(double x, double mean, double sigma, double a, do
         return math.NAN
     elif x < a or x > b:
         return -math.INFINITY
-    x = (x-mean) / sigma
     a = (a-mean) / sigma
     a = math.erfc(-a/math.sqrt(2.))/2.
     b = (b-mean) / sigma
